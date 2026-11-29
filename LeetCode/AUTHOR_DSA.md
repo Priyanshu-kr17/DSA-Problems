@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 26 / 238 (10.9%)
+- **Completed:** 27 / 238 (11.3%)
 
 ---
 
@@ -169,7 +169,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] To Lower Case
 - [ ] Remove Trailing Zeros
 - [ ] Senior Citizens Count
-- [ ] Number of Segments in a String
+- [x] [Number of Segments in a String](./C++/Easy/434. Number of Segments in a String/)
 - [ ] First Occurrence in a String
 - [ ] Shuffle String
 - [ ] Merge Strings Alternately

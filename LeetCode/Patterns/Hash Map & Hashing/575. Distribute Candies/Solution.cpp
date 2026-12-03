@@ -1,14 +1,12 @@
 class Solution {
 public:
-    int arrayPairSum(vector<int>& nums) {
-        int n = nums.size();
-        int maximized=0;
-        sort(begin(nums),end(nums));
-
-        // int x=0;
-        for(int i=0;i<n;i+=2){
-            maximized+= nums[i];
+    int distributeCandies(vector<int>& candyType) {
+        int n = candyType.size();
+        unordered_set<int> st;
+        for(int i=0;i<n;i++){
+            st.insert(candyType[i]);
         }
-        return maximized;
+        if(st.size()<n/2) return st.size();
+        return n/2;
     }
 };

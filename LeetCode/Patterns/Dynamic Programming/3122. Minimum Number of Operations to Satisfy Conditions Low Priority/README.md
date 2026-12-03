@@ -1,6 +1,6 @@
 # 📝 3122. Minimum Number of Operations to Satisfy Conditions❄ Low Priority (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/minimum-number-of-operations-to-satisfy-conditions)
+🔗 [Problem Link](https://leetcode.com/problems/minimum-number-of-operations-to-satisfy-conditions/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-C++-blue)
 

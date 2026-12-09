@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs Advanced DSA interview preparation list.
 
 ## Progress
-- **Completed:** 6 / 65 (9.2%)
+- **Completed:** 7 / 65 (10.8%)
 
 ---
 
@@ -62,7 +62,7 @@ Track your progress on the Curated 100hrs Advanced DSA interview preparation lis
 - [ ] Delete Nodes From Linked List Present in Array
 
 ### 📂 Module  2.1: Stack Fundamentals & Simula
-- [ ] Baseball Game
+- [x] [Baseball Game](./C++/Easy/Baseball Game/)
 - [ ] Validate Stack Sequences
 
 ### 📂 Module  2.2: Parentheses & Bracket Patte

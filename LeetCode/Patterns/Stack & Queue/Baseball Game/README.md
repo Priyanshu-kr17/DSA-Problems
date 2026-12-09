@@ -1,6 +1,6 @@
 # 📝 Baseball Game (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/baseball-game/?envType=problem-list-v2&envId=njj52oyc)
+🔗 [Problem Link](https://leetcode.com/problems/baseball-game)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-C++-blue)
 

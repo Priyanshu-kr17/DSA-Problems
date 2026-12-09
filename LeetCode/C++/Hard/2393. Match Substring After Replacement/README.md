@@ -8,8 +8,8 @@
 Array, Hash Table, String, String Matching
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 225 ms
+- **Memory:** 22.6 MB
 
 ---
 

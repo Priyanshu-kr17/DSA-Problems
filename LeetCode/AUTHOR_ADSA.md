@@ -62,7 +62,7 @@ Track your progress on the Curated 100hrs Advanced DSA interview preparation lis
 - [ ] Delete Nodes From Linked List Present in Array
 
 ### 📂 Module  2.1: Stack Fundamentals & Simula
-- [x] [Baseball Game](./C++/Easy/Baseball Game/)
+- [x] [Baseball Game](./C++/Easy/682. Baseball Game/)
 - [ ] Validate Stack Sequences
 
 ### 📂 Module  2.2: Parentheses & Bracket Patte

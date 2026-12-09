@@ -1,6 +1,6 @@
 # 📝 Match Substring After Replacement (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/match-substring-after-replacement/?envType=daily-question&envId=2026-12-09)
+🔗 [Problem Link](https://leetcode.com/problems/match-substring-after-replacement)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Hard-red) ![Language](https://img.shields.io/badge/Language-C++-blue)
 

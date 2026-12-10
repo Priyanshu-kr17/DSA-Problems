@@ -1,6 +1,6 @@
 # 📝 Sort Array By Parity II (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/sort-array-by-parity-ii)
+🔗 [Problem Link](https://leetcode.com/problems/sort-array-by-parity-ii/?envType=problem-list-v2&envId=njj52oyc)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-C++-blue)
 

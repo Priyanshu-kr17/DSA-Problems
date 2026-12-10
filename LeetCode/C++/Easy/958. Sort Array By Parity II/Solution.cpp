@@ -2,19 +2,23 @@ class Solution {
 public:
     vector<int> sortArrayByParityII(vector<int>& nums) {
         int n = nums.size();
+        vector<int> ans(n);
+
+        int even=0;
+        int odd=1;
 
         for(int i=0;i<n;i++){
-            if(nums[i]%2!=0 && i%2==0 || nums[i]%2==0 && i%2!=0){
-                int j = i+1;
-                while(j<n){
-                    if(nums[j]%2!=0 && j%2==0 || nums[j]%2==0 && j%2!=0){
-                        swap(nums[i],nums[j]);
-                        break;
-                    }
-                    j++;
-                }
+            if(nums[i]%2!=0){
+                ans[odd] = nums[i];
+                odd=odd+2;
+            }
+            else{
+                ans[even] = nums[i];
+                even=even+2;
             }
         }
-        return nums;
+        return ans;
+        
+        
     }
 };

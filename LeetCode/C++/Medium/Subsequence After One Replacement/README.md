@@ -1,6 +1,6 @@
 # 📝 Subsequence After One Replacement (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/subsequence-after-one-replacement/?envType=daily-question&envId=2026-12-11)
+🔗 [Problem Link](https://leetcode.com/problems/subsequence-after-one-replacement/solutions/?envType=daily-question&envId=2026-12-11)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-C++-blue)
 
@@ -8,7 +8,7 @@
 Two Pointers, String
 
 ### 🚀 Performance
-- **Runtime:** N/A
+- **Runtime:** Successfully Evaluated
 - **Memory:** N/A
 
 ---

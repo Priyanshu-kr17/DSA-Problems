@@ -21,6 +21,10 @@ public:
             i++;
 
         }
+        if(n==m){
+            if(count==0) return true;
+            return false;
+        }
         if(count>1) return false;
         return true;
 

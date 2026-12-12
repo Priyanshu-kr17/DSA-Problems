@@ -28,7 +28,7 @@ public:
             int right = (mid == n-1) ? -1 : mat[idx][mid+1];
 
             if(mat[idx][mid]>left && mat[idx][mid]>right) return {idx,mid};
-            else if(mat[idx][right]<right) lo = mid+1;
+            else if(mat[idx][mid]<right) lo = mid+1;
             else hi=mid-1;
         }
         return {-1,-1};

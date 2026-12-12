@@ -13,18 +13,23 @@ public:
     return idx;
     }
     vector<int> findPeakGrid(vector<vector<int>>& mat) {
-        int rows = mat.size();
-        int cols = mat[0].size();
+        int m = mat.size();
+        int n = mat[0].size();
 
-        for(int i=0;i<rows;i++){
-            int idx = findmax(i,mat);
+        int lo = 0;
+        int hi = n-1;
+        
+        while(hi>=lo){
+            int mid = lo+(hi-lo)/2;
 
-            int up = (i == 0) ? -1 : mat[i-1][idx];
-            int down = (i == rows-1) ? -1 : mat[i+1][idx];
-            int left = (idx == 0) ? -1 : mat[i][idx-1];
-            int right = (idx == cols-1) ? -1 : mat[i][idx+1];
+            int idx = findmax(mid,mat);
 
-            if(mat[i][idx]>left && mat[i][idx]>right && mat[i][idx]>up && mat[i][idx]>down) return {i,idx};
+            int left = (mid == 0) ? -1 : mat[idx][mid-1];
+            int right = (mid == n-1) ? -1 : mat[idx][mid+1];
+
+            if(mat[idx][mid]>left && mat[idx][mid]>right) return {idx,mid};
+            else if(mat[idx][mid]<right) lo = mid+1;
+            else hi=mid-1;
         }
         return {-1,-1};
     }

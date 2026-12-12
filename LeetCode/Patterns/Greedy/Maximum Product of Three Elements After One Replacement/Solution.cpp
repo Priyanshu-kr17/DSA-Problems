@@ -6,7 +6,8 @@ public:
             if(nums[i]<0) nums[i]*=-1;
         
         sort(nums.begin(),nums.end());
+        long long result = 1LL * 10e4 * (long long)nums[n-2] * (long long)nums[n-1];
 
-        return 10e4 * nums[n-2] * nums[n-1];
+        return result;
     }
 };

@@ -1,17 +1,20 @@
 class Solution {
 public:
-    int findmax(int row, vector<vector<int>>& mat) {
-    int n = mat[0].size();
+    
+
+    int findmax(int col, vector<vector<int>>& mat) {
+    int m = mat.size();
     int idx = 0;
 
-    for(int j = 1; j < n; j++) {
-        if(mat[row][j] > mat[row][idx]) {
-            idx = j;
+    for(int i = 1; i < m; i++) {
+        if(mat[i][col] > mat[idx][col]) {
+            idx = i;
         }
     }
 
     return idx;
     }
+    
     vector<int> findPeakGrid(vector<vector<int>>& mat) {
         int m = mat.size();
         int n = mat[0].size();
@@ -28,7 +31,7 @@ public:
             int right = (mid == n-1) ? -1 : mat[idx][mid+1];
 
             if(mat[idx][mid]>left && mat[idx][mid]>right) return {idx,mid};
-            else if(mat[idx][right]<right) lo = mid+1;
+            else if(mat[idx][mid]<right) lo = mid+1;
             else hi=mid-1;
         }
         return {-1,-1};

@@ -10,7 +10,7 @@ public:
         // downward pyramids
         for(int i=1;i<rows;i++){
             for(int j=1;j<cols-1;j++){
-                if(grid[i][j] && grid[i-1][j-1]) {
+                if(grid[i][j] && grid[i-1][j]) {
                     grid[i][j] = min(grid[i-1][j-1],grid[i-1][j+1]) + 1;
                     result+= grid[i][j]-1;
                 }
@@ -18,7 +18,7 @@ public:
         }
 
         grid=mat;
-        
+
         for(int i = 0; i < cols; i++) {
             int top = 0;
             int bottom = rows - 1;
@@ -32,7 +32,7 @@ public:
 
         for(int i=1;i<rows;i++){
             for(int j=1;j<cols-1;j++){
-                if(grid[i][j] && grid[i-1][j-1]) {
+                if(grid[i][j] && grid[i-1][j]) {
                     grid[i][j] = min(grid[i-1][j-1],grid[i-1][j+1]) + 1;
                     result+= grid[i][j]-1;
                 }

@@ -1,6 +1,6 @@
 # 📝 Count Fertile Pyramids in a Land (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/?envType=daily-question&envId=2026-12-14)
+🔗 [Problem Link](https://leetcode.com/problems/count-fertile-pyramids-in-a-land)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Hard-red) ![Language](https://img.shields.io/badge/Language-C++-blue)
 
@@ -8,7 +8,7 @@
 Array, Dynamic Programming, Matrix
 
 ### 🚀 Performance
-- **Runtime:** Successfully Evaluated
+- **Runtime:** N/A
 - **Memory:** N/A
 
 ---

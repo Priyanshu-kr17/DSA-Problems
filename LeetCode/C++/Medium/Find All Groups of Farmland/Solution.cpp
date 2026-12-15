@@ -11,14 +11,21 @@ public:
         int n = land.size(); // rows
         int m = land[0].size(); // cols
         queue<pair<int,int>> q;
+
         q.push({row,col});
+        isVisited[row][col] = 1;
+
         vector<int> bottom(2);
+        bottom[0] = row;
+        bottom[1] = col;
 
         while(!q.empty()){
             auto ele = q.front(); q.pop();
 
             int i = ele.first;
             int j = ele.second;
+            bottom[0] = max(bottom[0], i);
+            bottom[1] = max(bottom[1], j);
 
             for(int k = 0;k<4;k++){
                 int newi = i + rows[k];

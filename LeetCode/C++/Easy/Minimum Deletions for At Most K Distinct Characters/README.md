@@ -1,6 +1,6 @@
 # 📝 Minimum Deletions for At Most K Distinct Characters (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/?envType=daily-question&envId=2026-12-22)
+🔗 [Problem Link](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-C++-blue)
 

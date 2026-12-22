@@ -9,13 +9,20 @@ public:
             mp[s[i]]++;
         }
         
-        int del = INT_MAX;
-        if(mp.size()>k){
+        int del = 0;
+        while(mp.size()>k){
+            int x=INT_MAX;
+            int key;
             for(auto ele:mp){
-                del = min(del,ele.second);
+                
+                if(x>ele.second){
+                    x=ele.second;
+                    key= ele.first;
+                }
             }
-            return del;
+            mp.erase(key);
+            del+= x;
         }
-        return 0;
+        return del;
     }
 };

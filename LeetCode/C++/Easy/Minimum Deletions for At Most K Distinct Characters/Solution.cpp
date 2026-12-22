@@ -10,12 +10,7 @@ public:
         }
         
         int del = INT_MAX;
-        if(mp.size()>k){
-            for(auto ele:mp){
-                del = min(del,ele.second);
-            }
-            return del;
-        }
+        
         return 0;
     }
 };

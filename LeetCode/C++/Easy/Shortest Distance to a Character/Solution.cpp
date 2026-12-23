@@ -6,7 +6,7 @@ public:
         vector<int> pre(n); // store position from left
         vector<int> post(n); // store position from right
         
-        int idx = INT;
+        int idx = INT_MAX;
         
         for(int i=0;i<n;i++){
             if(s[i]==c){
@@ -18,7 +18,7 @@ public:
             }
         }
 
-        idx = n;
+        idx = INT_MAX;
 
         for(int i=n-1;i>=0;i--){
             if(s[i]==c){

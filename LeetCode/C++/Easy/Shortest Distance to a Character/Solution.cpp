@@ -6,7 +6,7 @@ public:
         vector<int> pre(n); // store position from left
         vector<int> post(n); // store position from right
         
-        int idx = n;
+        int idx = INT;
         
         for(int i=0;i<n;i++){
             if(s[i]==c){
